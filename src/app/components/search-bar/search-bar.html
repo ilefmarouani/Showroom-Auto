@@ -1,0 +1,26 @@
+<div class="container-fluid header">
+    <div class="input-group input-group-lg">
+  <span class="input-group-text" >Brand</span>
+  <input (input)="selectAutoList(brand.value)" type="text" class="form-control"
+  placeholder="e.g. Audi" #brand >
+<button (click)="selectAutoList(brand.value)" class="btn btn-success" >Search</button>
+</div>
+</div>
+
+
+
+<div class="container auto-container">
+
+  @for (auto of selectedAutos; track auto.id) {
+  <div class="card" style="width: 18rem;">
+  <img src={{auto.photo}} class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">{{auto.brand}} - {{auto.model}}</h5>
+    <p class="card-text">power : {{auto.power}}</p>
+        <p class="card-text">price : {{auto.price | currency:'TND'}}</p>
+            <p class="card-text">only : {{auto.availability}} units available</p>
+    <button href="#"class="btn btn-success more-details" (click)="showDetails(auto)">More details</button>
+  </div>
+</div> 
+  }
+</div>

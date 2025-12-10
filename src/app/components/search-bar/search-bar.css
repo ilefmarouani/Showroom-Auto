@@ -1,0 +1,67 @@
+
+.header{
+    padding: 50px;
+}
+
+input{
+    color: rgb(2, 25, 34);
+    border:#c7fcd6 2px solid;
+    
+}
+
+.auto-container{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    flex-wrap:wrap ;
+}
+
+.card{
+    box-shadow: 2px 2px 10px rgb(7, 18, 24);
+    margin: 20px;
+}
+
+.card-body{
+    background-color: rgb(209, 211, 211);
+    color:black;
+    border:#aec8b4 2px solid;
+}
+
+button{
+    background-color: #66a985;
+    border: #96caa3 2px solid;
+}
+
+button:hover{
+    background-color: #4e8b6c; 
+}
+
+button:active{
+    background-color: #3f745a;
+}
+
+input:focus {
+    outline: none;
+    box-shadow: 0 0 3px #66a985; /* léger halo vert */
+    border-color: #66a985;
+}
+
+.more-details {
+    background-color: #66a985;
+    border: #96caa3 2px solid;
+    color: white;
+}
+
+.more-details:hover {
+    background-color: #4e8b6c;
+}
+
+.more-details:active {
+    background-color: #3f745a;
+}
+
+
+
+
+
+
